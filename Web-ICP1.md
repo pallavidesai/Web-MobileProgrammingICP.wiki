@@ -5,6 +5,10 @@
 
 ***
 
+## Introduction
+
+This ICP is all about Installation of WebStorm, GitHub and discussion about GitHub
+
 ## Task 1
 ###  WebStorm installation 
 

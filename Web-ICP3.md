@@ -40,17 +40,19 @@
 
 ![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP3/document/2o.JPG)
 
+### After user selection, output will be alerted 
+
 ![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP3/document/2oo.JPG)
 
 ### Task 2 
 
 ### Step 1 : Using bootstrap we can make pages responsive 
 
-![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP3/document/bootstrap1.JPG)
+![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP3/document/bootstrap.JPG)
 
 ### Step 2 : Using bootstrap classes we can create HTML elements which will be responsive 
 
-![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP3/document/bootstrap2.JPG)
+![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP3/document/bootstrap1.JPG)
 
 ### Output
 
@@ -59,6 +61,8 @@
 ### When page is resized , page stays responsive 
 
 ![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP3/document/2.JPG)
+
+### One column goes down the other when the page is small to make the page responsive
 
 ![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP3/document/3.JPG)
 

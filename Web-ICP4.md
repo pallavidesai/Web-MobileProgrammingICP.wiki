@@ -35,10 +35,14 @@ Following the user's account details is displayed when any user is searched by u
 
 ![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP4/docs/hovero1.JPG)
 
+* After hovering on first Image
+
 ![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP4/docs/hovero2.JPG)
 
 ## Task 2
 
 ![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP4/docs/gito1.JPG)
+
+
 
 ![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Web/ICP4/docs/gito2.JPG)

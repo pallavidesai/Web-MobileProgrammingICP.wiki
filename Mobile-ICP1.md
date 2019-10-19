@@ -31,7 +31,7 @@
 
 ### On successful login - Home Page 
 
-![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Mobile/ICP1/docs/home.PNG)
+![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Mobile/ICP1/docs/main.PNG)
 
 ### When clicked logout button
 

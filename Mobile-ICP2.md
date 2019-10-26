@@ -1,4 +1,4 @@
-# Web Programming ICP 2
+# Mobile Programming ICP 2
 
 ### Submitted by: Pallavi Desai
 

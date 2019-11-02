@@ -15,5 +15,5 @@
 
 ### More details about the earthquake 
 
-![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Mobile/ICP3/docs/image.jpeg)
+![](https://github.com/pallavidesai/Web-MobileProgrammingICP/blob/master/2019Fall-Mobile/ICP3/docs/main.jpeg)
 
